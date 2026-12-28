@@ -1,0 +1,11 @@
+numpy==2.4.6
+pandas==3.1.2
+matplotlib==3.10.9
+scikit-learn==1.10.0
+scipy==1.18.1
+mlxtend==0.25.0
+networkx==3.7
+joblib==1.6.0
+threadpoolctl==3.8.0
+narwhals==2.31.0
+cloudpickle==3.1.3
